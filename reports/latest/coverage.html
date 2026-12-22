@@ -217,7 +217,7 @@
 				
 				<option value="file80">github.com/Grano22/aiculator/internal/swarm/meta.go (86.5%)</option>
 				
-				<option value="file81">github.com/Grano22/aiculator/internal/swarm/service.go (83.9%)</option>
+				<option value="file81">github.com/Grano22/aiculator/internal/swarm/service.go (83.3%)</option>
 				
 				<option value="file82">github.com/Grano22/aiculator/internal/swarm/sessions.go (90.6%)</option>
 				
@@ -235,9 +235,9 @@
 				
 				<option value="file89">github.com/Grano22/aiculator/internal/vlog/vlog.go (94.8%)</option>
 				
-				<option value="file90">github.com/Grano22/aiculator/internal/work/work.go (85.2%)</option>
+				<option value="file90">github.com/Grano22/aiculator/internal/work/work.go (84.8%)</option>
 				
-				<option value="file91">github.com/Grano22/aiculator/pkg/observe/analytics.go (97.0%)</option>
+				<option value="file91">github.com/Grano22/aiculator/pkg/observe/analytics.go (96.4%)</option>
 				
 				<option value="file92">github.com/Grano22/aiculator/pkg/observe/observe.go (99.3%)</option>
 				
@@ -24899,7 +24899,7 @@ func (s *Service) snapshot(ctx context.Context, a engine.Agent, id string, lease
 func (s *Service) Progress(ctx context.Context, a engine.Agent, id string, lease uint64, evidence, note string, u core.Usage) (core.Task, error) {
         <span class="cov8" title="1">ev, ref, err := s.snapshot(ctx, a, id, lease, note)
         if err != nil </span>{
-                <span class="cov8" title="1">return core.Task{}, err
+                <span class="cov0" title="0">return core.Task{}, err
 </span>        }
         <span class="cov8" title="1">if s.Work != nil </span>{
                 <span class="cov8" title="1">evidence = ev
@@ -28006,7 +28006,7 @@ func (m *Manager) Snapshot(ctx context.Context, t core.Task, note string) (tree,
         defer os.Remove(idxPath)
         env := []string{"GIT_INDEX_FILE=" + idxPath}
         if _, err := m.gitEnv(ctx, dir, env, "add", "-A"); err != nil </span>{
-                <span class="cov8" title="1">return "", "", err
+                <span class="cov0" title="0">return "", "", err
 </span>        }
         <span class="cov8" title="1">if tree, err = m.gitEnv(ctx, dir, env, "write-tree"); err != nil </span>{
                 <span class="cov0" title="0">return "", "", err
@@ -28700,7 +28700,7 @@ func (x *FlowIndex) cfd(picked []*taskHistory, from, to int64, points int) CFD {
                                 <span class="cov8" title="1">j++
 </span>                        }
                         <span class="cov8" title="1">if j == 0 </span>{
-                                <span class="cov8" title="1">continue</span> // Not created yet.
+                                <span class="cov0" title="0">continue</span> // Not created yet.
                         }
                         <span class="cov8" title="1">if i, ok := idx[h.moves[j-1].state]; ok </span>{
                                 <span class="cov8" title="1">counts[i][k]++

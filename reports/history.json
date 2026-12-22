@@ -412,5 +412,51 @@
         "ns/op": 2.455
       }
     }
+  },
+  {
+    "sha": "cc54e9c852ca6043de501f3c0708d7d1d7e1a220",
+    "at": "2026-12-22T22:09:00.291004009Z",
+    "medians": {
+      "internal/api.HTTPHeartbeat": {
+        "B/op": 11294,
+        "allocs/op": 112,
+        "ns/op": 53299
+      },
+      "internal/auth.Verify": {
+        "B/op": 80,
+        "allocs/op": 1,
+        "ns/op": 41.515
+      },
+      "internal/engine.AddAndGrant": {
+        "B/op": 19212,
+        "allocs/op": 190,
+        "ns/op": 61363.5
+      },
+      "internal/engine.GrantCycle": {
+        "B/op": 16528.5,
+        "allocs/op": 176,
+        "ns/op": 54924
+      },
+      "internal/engine.HeartbeatWithWaiters": {
+        "B/op": 866,
+        "allocs/op": 5,
+        "ns/op": 1576.5
+      },
+      "internal/store.MarshalTaskPointer": {
+        "B/op": 712,
+        "allocs/op": 8,
+        "ns/op": 1510.5
+      },
+      "internal/store.MarshalTaskValue": {
+        "B/op": 1864,
+        "allocs/op": 10,
+        "ns/op": 1762
+      },
+      "internal/vlog.Disabled": {
+        "B/op": 0,
+        "allocs/op": 0,
+        "ns/op": 1.7985
+      }
+    }
   }
 ]
